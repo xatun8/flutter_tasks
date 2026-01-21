@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../core/constants/app_colors.dart';
-import '../core/extensions/sized_box_extension.dart';
-import '../cubits/cart/cart_cubit.dart';
-import '../data/model/product_card_model.dart';
-import '../widgets/custom_app_bar.dart';
-import '../widgets/custom_button.dart';
+import '../../../core/constants/app_colors.dart';
+import '../../../core/extensions/sized_box_extension.dart';
+import '../../../cubits/cart/cart_cubit.dart';
+import '../../../data/model/product_card_model.dart';
+import '../../widgets/custom_app_bar.dart';
+import '../../widgets/custom_button.dart';
 
 class ProductDetailPage extends StatelessWidget {
   final Product product;

@@ -1,6 +1,6 @@
-import '../core/constants/app_colors.dart';
-import '../core/constants/app_radiuses.dart';
-import '../core/extensions/widget_state_all_extension.dart';
+import '../../core/constants/app_colors.dart';
+import '../../core/constants/app_radiuses.dart';
+import '../../core/extensions/widget_state_all_extension.dart';
 import 'package:flutter/material.dart';
 
 

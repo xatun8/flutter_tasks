@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../../core/constants/app_colors.dart';
-import '../../../core/constants/app_paddings.dart';
-import '../../../core/extensions/sized_box_extension.dart';
-import '../../../cubits/cart/cart_cubit.dart';
-import '../../../cubits/cart/cart_state.dart';
+import '../../../../../core/constants/app_colors.dart';
+import '../../../../../core/constants/app_paddings.dart';
+import '../../../../../core/extensions/sized_box_extension.dart';
+import '../../../../../cubits/cart/cart_cubit.dart';
+import '../../../../../cubits/cart/cart_state.dart';
 import '../../widgets/custom_app_bar.dart';
 import '../../widgets/custom_button.dart';
 import '../../widgets/custom_button_nav_bar.dart';

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../../core/constants/app_colors.dart';
+import '../../../core/constants/app_colors.dart';
 
 class OrDivider extends StatelessWidget {
   const OrDivider({super.key, this.text = 'or'});

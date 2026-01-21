@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../../data/model/product_card_model.dart';
+import '../../../../data/model/product_card_model.dart';
 import 'product_image_section.dart';
 import 'product_info_section.dart';
 

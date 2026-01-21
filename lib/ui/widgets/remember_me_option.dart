@@ -1,14 +1,14 @@
 
 import 'package:animate_do/animate_do.dart';
-import '../core/extensions/color_filter_extension.dart';
-import '../core/extensions/sized_box_extension.dart';
+import '../../core/extensions/color_filter_extension.dart';
+import '../../core/extensions/sized_box_extension.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
-import '../../core/constants/app_assets.dart';
-import '../../core/constants/app_colors.dart';
-import '../../core/constants/app_radiuses.dart';
-import '../../core/constants/app_text_styles.dart';
+import '../../../core/constants/app_assets.dart';
+import '../../../core/constants/app_colors.dart';
+import '../../../core/constants/app_radiuses.dart';
+import '../../../core/constants/app_text_styles.dart';
 
 
 class RememberMeOption extends StatefulWidget {

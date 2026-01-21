@@ -1,17 +1,17 @@
-import '../categories/my_card_page.dart';
-import '../cubits/cart/cart_cubit.dart';
-import '../cubits/cart/cart_state.dart';
+import '../pager/categories/my_card_page.dart';
+import '../../cubits/cart/cart_cubit.dart';
+import '../../cubits/cart/cart_state.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_svg/svg.dart';
 
-import '../../core/constants/app_assets.dart';
-import '../../core/constants/app_colors.dart';
-import '../../core/constants/app_paddings.dart';
-import '../../core/constants/app_text_styles.dart';
-import '../../core/extensions/sized_box_extension.dart';
-import '../../core/extensions/widget_state_all_extension.dart';
-import '../../core/helpers/go.dart';
+import '../../../core/constants/app_assets.dart';
+import '../../../core/constants/app_colors.dart';
+import '../../../core/constants/app_paddings.dart';
+import '../../../core/constants/app_text_styles.dart';
+import '../../../core/extensions/sized_box_extension.dart';
+import '../../../core/extensions/widget_state_all_extension.dart';
+import '../../../core/helpers/go.dart';
 
 class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
   const CustomAppBar({

@@ -1,5 +1,5 @@
 import 'package:decoze_app/core/extensions/widget_state_property_all_extensions.dart';
-import 'package:decoze_app/widgets/custom_text_button.dart';
+import 'package:decoze_app/ui/widgets/custom_text_button.dart';
 import 'package:flutter/widgets.dart';
 
 

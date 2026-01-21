@@ -1,8 +1,8 @@
-import '../../../../core/constants/app_paddings.dart';
-import '../../../../core/constants/app_radiuses.dart';
+import '../../../../../../core/constants/app_paddings.dart';
+import '../../../../../../core/constants/app_radiuses.dart';
 import 'package:flutter/material.dart';
 import 'package:shimmer/shimmer.dart';
-import '../../../../core/constants/app_colors.dart';
+import '../../../../../../core/constants/app_colors.dart';
 
 class ProductShimmer extends StatelessWidget {
   const ProductShimmer({super.key});

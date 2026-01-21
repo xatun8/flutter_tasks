@@ -1,5 +1,5 @@
-import '../../cubits/cart/cart_cubit.dart';
-import '../../data/model/product_card_model.dart';
+import '../../../../cubits/cart/cart_cubit.dart';
+import '../../../../data/model/product_card_model.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 

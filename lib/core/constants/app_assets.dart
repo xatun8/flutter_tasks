@@ -1,10 +1,9 @@
 class AppAssets {
   AppAssets._();
 
-  static const String _svgImage = 'assets/images/svg';
   static const String _pngImage = 'assets/images/png';
   static const String _icons = 'assets/icons';
-  static const String _jsons = 'assets/json';
+
 
   // Icons
   static const String apple = '$_icons/apple.svg';

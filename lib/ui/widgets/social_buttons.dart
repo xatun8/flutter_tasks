@@ -1,6 +1,6 @@
 import 'package:decoze_app/core/extensions/sized_box_extension.dart';
 
-import '../../core/constants/app_assets.dart';
+import '../../../core/constants/app_assets.dart';
 import 'social_icon_button.dart';
 import 'package:flutter/material.dart';
 

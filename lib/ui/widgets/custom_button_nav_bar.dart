@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
-import '../../core/constants/app_colors.dart';
-import '../../core/constants/app_radiuses.dart';
-import '../../data/model/nav_item_model.dart';
+import '../../../core/constants/app_colors.dart';
+import '../../../core/constants/app_radiuses.dart';
+import '../../../data/model/nav_item_model.dart';
 
 class CustomBottomNavBar extends StatefulWidget {
   final List<NavItemModel> items;
